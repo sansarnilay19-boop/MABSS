@@ -11,7 +11,6 @@ A full-stack MERN website for the NGO — featuring donation collection, program
 | Frontend | React 18, React Router v6 |
 | Backend | Node.js, Express.js |
 | Database | MongoDB (Mongoose) |
-| Payment | Razorpay |
 | Auth | JWT + bcryptjs |
 | Styling | Custom CSS (no framework) |
 
@@ -37,7 +36,7 @@ mangalmurti/
 │   │   └── admin.js         # Auth + dashboard
 │   ├── middleware/auth.js   # JWT middleware
 │   ├── index.js             # Server entry point
-│   └── .env.example
+│  
 │
 ├── client/                  # React frontend
 │   ├── public/index.html
@@ -50,7 +49,7 @@ mangalmurti/
 │       │   ├── Home.js
 │       │   ├── About.js
 │       │   ├── Programs.js
-│       │   ├── Donate.js        # Razorpay integration
+│       │   ├── Donate.js      
 │       │   ├── BloodCamp.js
 │       │   ├── Tricycle.js
 │       │   ├── Gallery.js
@@ -81,16 +80,9 @@ npm run install-all
 PORT=5000
 MONGO_URI=mongodb://localhost:27017/mangalmurti
 JWT_SECRET=your_super_secret_key_here
-RAZORPAY_KEY_ID=rzp_test_xxxxxxxxxxxxx
-RAZORPAY_KEY_SECRET=your_razorpay_secret
 EMAIL_USER=your_gmail@gmail.com
 EMAIL_PASS=your_app_password
 CLIENT_URL=http://localhost:3000
-```
-
-**client/.env** (copy from `.env.example`):
-```env
-REACT_APP_RAZORPAY_KEY_ID=rzp_test_xxxxxxxxxxxxx
 ```
 
 ### 3. Create First Admin User
@@ -128,7 +120,7 @@ npm run dev
 | Home | `/` | Hero, programs overview, impact stats, testimonials |
 | About | `/about` | Organisation history, team, values, legal info |
 | Programs | `/programs` | Detailed write-up of all 3 programs |
-| Donate | `/donate` | Razorpay donation form with cause selection |
+| Donate | `/donate` | donation form with cause selection |
 | Blood Camp | `/blood-camp` | Blood donor registration form |
 | Tricycle | `/tricycle` | Tricycle application form |
 | Gallery | `/gallery` | Photo gallery with category filters |
@@ -153,7 +145,7 @@ npm run dev
 ### Public
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| POST | `/api/donations/create-order` | Create Razorpay order |
+| POST | `/api/donations/create-order` |
 | POST | `/api/donations/verify-payment` | Verify payment signature |
 | GET | `/api/donations/stats` | Public donation stats |
 | POST | `/api/contact` | Submit contact message |
@@ -185,7 +177,6 @@ npm run dev
 
 ### Frontend (e.g. Vercel / Netlify)
 1. Build: `cd client && npm run build`
-2. Set `REACT_APP_RAZORPAY_KEY_ID` environment variable
 3. Add a redirect rule: `/* → /index.html` (for React Router)
 4. Update the `proxy` in `client/package.json` to your deployed backend URL
 
@@ -205,7 +196,7 @@ Use [MongoDB Atlas](https://www.mongodb.com/atlas) for a free hosted MongoDB clu
 
 ## 📞 Support
 
-For questions about setup, contact: **info@mangalmurti.org**
+For questions about setup, contact: **mass.amravati@gmail.com**
 
 ---
 
