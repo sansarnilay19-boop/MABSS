@@ -1,0 +1,14 @@
+{
+  "name": "mangalmurti-seva-samiti",
+  "version": "1.0.0",
+  "description": "MERN Stack website for Mangalmurti Aarogya Va Baheddeshiya Seva Samiti",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\"",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
