@@ -130,16 +130,6 @@ npm run dev
 
 ---
 
-## 💳 Razorpay Setup
-
-1. Create a Razorpay account at https://razorpay.com
-2. Get your Key ID and Key Secret from the dashboard
-3. Use **Test Mode** keys during development
-4. Switch to **Live Mode** keys for production
-5. Add keys to both `.env` files
-
----
-
 ## 🛡️ API Endpoints
 
 ### Public
